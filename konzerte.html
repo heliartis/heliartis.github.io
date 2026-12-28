@@ -4,19 +4,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Konzerte – HeliArtis Flötenquartett</title>
-  <link href="https://fonts.googleapis.com/css2?family=Merienda&family=Caveat&family=Bitter:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header>
-    <h1>HeliArtis Flötenquartett</h1>
-    <p>Elegante, ausdrucksstarke und bezaubernde Musik</p>
+    <h1><img src="logo.svg" alt="HeliArtis Flötenquartett" width="440" height="159"></h1>
   </header>
 
   <nav class="menu" aria-label="Hauptmenü">
     <a href="index.html">Startseite</a>
     <a href="ueber-uns.html">Über uns</a>
     <a href="konzerte.html" aria-current="page">Konzerte</a>
+    <a href="galerie.html">Galerie</a>
     <a href="repertoire.html">Repertoire</a>
     <a href="kontakt.html">Kontakt</a>
   </nav>
@@ -24,21 +23,73 @@
   <main>
     <section>
       <h2>Konzerte</h2>
+      <p>Neue Termine finden Sie hier, sobald sie feststehen. Bis dahin laden wir Sie zu einem Rückblick ein.</p>
 
-      <!-- Für ein neues Konzert einen ganzen Block von <div class="event"> bis </div> kopieren -->
-      <div class="event">
-        <strong>15. Juni 2025</strong><br>
-        Sommerserenade im Central Park, 18:00 Uhr
-      </div>
-      <div class="event">
-        <strong>4. Juli 2025</strong><br>
-        Konzert zum Unabhängigkeitstag im Arts Pavilion, 16:00 Uhr
-      </div>
+      <!-- Neues Konzert: einen Block von <article> bis </article> kopieren und oben einfügen -->
+      <article class="event" id="floris">
+        <a class="plakat" href="plakat-floris.jpg"><img src="plakat-floris.jpg" alt="Plakat zum Konzert „Floris“ (vergrößern)" width="1000" height="1414"></a>
+        <div>
+        <h3>Floris</h3>
+        <p class="schlagzeile">Musik zum Träumen</p>
+        <ul class="termine">
+          <li><strong>22. März 2026, 15:30 Uhr</strong><br>Novalishaus Bad Aibling</li>
+        </ul>
+        <p>Mit „Floris“ haben wir im März 2026 den Frühling im Novalishaus Bad Aibling begrüßt. Auf dem Programm standen Werke von Catherine McMichael, Herman Beeftink und Gary Schocker. Schocker ist selbst Flötist, und das hört man seiner Musik an. Eine besondere Klangfarbe brachte das Klavier ins Spiel: Rita Prijon ergänzte an diesem Nachmittag unser Quartett. Zu den vier Flöten kam so ein warmes, volles Fundament. Es war ein Programm voller Gefühl, für alle, die bei Musik gern die Gedanken schweifen lassen.</p>
+        <p class="besetzung">Mit Monika Bendner, Anna Ecker, Franziska Schießl, Petra Wilhelm. Klavier: Rita Prijon</p>
+        </div>
+      </article>
+
+      <article class="event" id="spring-day">
+        <a class="plakat" href="plakat-springday.jpg"><img src="plakat-springday.jpg" alt="Plakat zum Konzert „Sound of a Spring Day“ (vergrößern)" width="1000" height="1414"></a>
+        <div>
+        <h3>Sound of a Spring Day</h3>
+        <p class="schlagzeile">So cool kann moderne Flötenmusik sein</p>
+        <ul class="termine">
+          <li><strong>10. Mai 2025, 19:00 Uhr</strong><br>Auferstehungskirche Traunstein</li>
+          <li><strong>11. Mai 2025, 18:00 Uhr</strong><br>Gimpelkeller Wasserburg</li>
+        </ul>
+        <p>Zwei Abende, zwei ganz unterschiedliche Orte: Mit „Sound of a Spring Day“ waren wir im Mai 2025 in Traunstein und Wasserburg zu Gast. Im Mittelpunkt stand Musik moderner Komponist*innen. Wir wollten zeigen, wie gefühlvoll, inspirierend und cool moderne Flötenliteratur sein kann. Wer bei „modern“ zuerst an sperrige Klänge denkt, kann hier viel entdecken. Vier Flöten können singen, flüstern, schimmern und grooven. Auch der Raum spielt dabei mit: Eine Kirche lässt die Töne nachklingen, ein Keller rückt sie ganz nah heran.</p>
+        <p class="besetzung">Mit Anna Ecker, Steffi Schäfer, Franziska Schießl, Petra Wilhelm</p>
+        <p class="besetzung"><a href="galerie.html">Fotos vom Konzert ansehen</a></p>
+        </div>
+      </article>
+
+      <article class="event">
+        <a class="plakat" href="plakat-innenhof.jpg"><img src="plakat-innenhof.jpg" alt="Plakat der Wasserburger Innenhofkonzerte (vergrößern)" width="1000" height="1414"></a>
+        <div>
+        <h3>Wasserburger Innenhofkonzerte</h3>
+        <p class="schlagzeile">Musik im versteckten Innenhof</p>
+        <ul class="termine">
+          <li><strong>11. Oktober 2024, 17:30 Uhr</strong><br>Innenhof Englisches Institut, Wasserburg am Inn</li>
+        </ul>
+        <p>Im Oktober 2024 waren wir bei den „Wasserburger Innenhofkonzerten“ zu Gast. Die Idee der Reihe: Innenhöfe der Altstadt, die sonst meist verschlossen sind, öffnen für zwei Stunden ihre Türen. Wir durften den Innenhof des Englischen Instituts zum Klingen bringen. Es war das dritte und letzte Konzert der Reihe in diesem Jahr. Statt im Konzertsaal spielten wir unter freiem Himmel, fast wie Straßenmusikerinnen. Der Eintritt war frei, und wer neugierig war, konnte einfach hereinkommen und zuhören.</p>
+        <p class="besetzung">Mit Anna Ecker, Steffi Schäfer, Franziska Schießl, Petra Wilhelm</p>
+        <p class="besetzung">Veranstaltung und Plakat: Stadt Wasserburg am Inn</p>
+        </div>
+      </article>
+
+      <article class="event" id="summertime">
+        <a class="plakat" href="plakat-summertime.jpg"><img src="plakat-summertime.jpg" alt="Plakat zum Konzert „Summertime!“ (vergrößern)" width="1000" height="1414"></a>
+        <div>
+        <h3>Summertime!</h3>
+        <p class="schlagzeile">Bunt gemischt durch den Sommer</p>
+        <ul class="termine">
+          <li><strong>19. Juli 2024, 19:00 Uhr</strong><br>Kirche St. Margaretha, Unterübermoos (Pfaffing)</li>
+          <li><strong>21. Juli 2024, 18:30 Uhr</strong><br>Auferstehungskirche Traunstein</li>
+        </ul>
+        <p>Im Juli 2024 haben wir den Sommer gleich zweimal gefeiert: in Unterübermoos und in Traunstein. „Summertime!“ war ein Programm ohne Schubladen. Klassik stand neben Filmmusik, irische Klänge neben Originalliteratur für Flöten. Gerade diese Mischung macht für uns den Reiz eines Flötenquartetts aus. Vier Flöten klingen mal wie ein kleines Orchester, mal wie ein einziger langer Atemzug. So bekommen bekannte Melodien ein neues Gewand, und weniger Bekanntes lässt sich entdecken.</p>
+        <p class="besetzung">Mit Anna Ecker, Steffi Schäfer, Franziska Schießl, Petra Wilhelm</p>
+        <p class="besetzung"><a href="galerie.html">Fotos vom Konzert ansehen</a></p>
+        </div>
+      </article>
+
     </section>
   </main>
 
   <footer>
-    <p>&copy; 2025 HeliArtis Flötenquartett</p>
+    <a href="impressum.html">Impressum</a>
+    <a class="instagram-icon" href="https://www.instagram.com/heliartis/" target="_blank" rel="noopener" aria-label="HeliArtis auf Instagram" title="@heliartis auf Instagram"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" aria-hidden="true" fill="currentColor" class="bi bi-instagram" viewBox="0 0 16 16"><path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/></svg></a>
+    <a href="datenschutz.html">Datenschutz</a>
   </footer>
 </body>
 </html>

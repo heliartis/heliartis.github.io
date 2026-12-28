@@ -319,7 +319,8 @@ main p {
 
 .mitglieder h3,
 .bild-text h3,
-.verteiler h3 {
+.verteiler h3,
+.kacheln h3 {
   font-family: 'Caveat', cursive;
   font-size: 1.9rem;
   line-height: 1.1;
@@ -338,10 +339,6 @@ main p {
 .mitglieder p,
 .bild-text p {
   margin: 8px 0 0;
-}
-
-.luecke {
-  font-style: italic;
 }
 
 .bild-text {
@@ -424,4 +421,68 @@ main p {
 .verteiler {
   border-top: 1px solid #DCC79A;
   padding-top: 36px;
+}
+
+/* Startseite */
+.startbild {
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: 50% 80%;
+}
+
+.kacheln {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 28px;
+}
+
+.kacheln a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.kacheln img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  box-shadow: 0 4px 16px rgba(62, 38, 21, 0.22);
+  margin-bottom: 16px;
+}
+
+.kacheln .unten {
+  object-position: 50% 90%;
+}
+
+.kacheln p {
+  margin: 6px 0 0;
+}
+
+.kacheln a:hover h3 {
+  text-decoration: underline;
+}
+
+.presse {
+  border-top: 1px solid #DCC79A;
+  padding-top: 36px;
+  text-align: center;
+}
+
+.presse blockquote {
+  font-family: 'Caveat', cursive;
+  font-size: 2.2rem;
+  line-height: 1.2;
+  color: var(--titel);
+  margin: 0;
+}
+
+.presse p {
+  margin: 8px 0 0;
+}
+
+@media (max-width: 640px) {
+  .kacheln {
+    grid-template-columns: 1fr;
+  }
 }
